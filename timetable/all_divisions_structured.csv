@@ -1,0 +1,259 @@
+year,division,day,time_slot,entry,subject,batch,faculty,classroom,entry_type,target_group
+2,B,MON,9:00 - 9:55,DBMS:SAC:401,DBMS,,SAC,401,theory,all_batches
+2,B,MON,9:55 - 10:50,OS:SDB:401,OS,,SDB,401,theory,all_batches
+2,B,MON,10:50 - 11:45,DSL:B1:RCR:C03,DSL,B1,RCR,C03,practical,B1
+2,B,MON,10:50 - 11:45,DBMSL:B3:BKP:C07,DBMSL,B3,BKP,C07,practical,B3
+2,B,MON,10:50 - 11:45,DMT:B2:APD:D-2,DMT,B2,APD,D-2,practical,B2
+2,B,MON,11:45 - 12:40,DSL:B1:RCR:C03,DSL,B1,RCR,C03,practical,B1
+2,B,MON,11:45 - 12:40,DBMSL:B3:BKP:C07,DBMSL,B3,BKP,C07,practical,B3
+2,B,MON,11:45 - 12:40,DMT:B2:APD:D-2,DMT,B2,APD,D-2,practical,B2
+2,B,MON,1:35- 2:30,DS:MHW:401,DS,,MHW,401,theory,all_batches
+2,B,MON,2:30 - 3:25,JAVA:B1:AMK:C08,JAVA,B1,AMK,C08,practical,B1
+2,B,MON,2:30 - 3:25,OSL:B3:RVB:C07,OSL,B3,RVB,C07,practical,B3
+2,B,MON,3:25 - 4:20,JAVA:B1:AMK:C08,JAVA,B1,AMK,C08,practical,B1
+2,B,MON,3:25 - 4:20,OSL:B3:RVB:C07,OSL,B3,RVB,C07,practical,B3
+2,B,TUE,9:00 - 9:55,JAVA:B1:AMK:C10,JAVA,B1,AMK,C10,practical,B1
+2,B,TUE,9:00 - 9:55,DSL:B2:RSD:C04,DSL,B2,RSD,C04,practical,B2
+2,B,TUE,9:00 - 9:55,WAD:B3:AKK:C03,WAD,B3,AKK,C03,practical,B3
+2,B,TUE,9:55 - 10:50,JAVA:B1:AMK:C10,JAVA,B1,AMK,C10,practical,B1
+2,B,TUE,9:55 - 10:50,DSL:B2:RSD:C04,DSL,B2,RSD,C04,practical,B2
+2,B,TUE,9:55 - 10:50,WAD:B3:AKK:C03,WAD,B3,AKK,C03,practical,B3
+2,B,TUE,10:50 - 11:45,DBMSL:B2:JIR:C07,DBMSL,B2,JIR,C07,practical,B2
+2,B,TUE,10:50 - 11:45,DSL:B3:BKP:C04,DSL,B3,BKP,C04,practical,B3
+2,B,TUE,11:45 - 12:40,DBMSL:B2:JIR:C07,DBMSL,B2,JIR,C07,practical,B2
+2,B,TUE,11:45 - 12:40,DSL:B3:BKP:C04,DSL,B3,BKP,C04,practical,B3
+2,B,TUE,1:35- 2:30,DM:BSV:402,DM,,BSV,402,theory,all_batches
+2,B,TUE,2:30 - 3:25,DBMSL:B1:TRK:C04,DBMSL,B1,TRK,C04,practical,B1
+2,B,TUE,2:30 - 3:25,JAVA:B2:AKB:C07,JAVA,B2,AKB,C07,practical,B2
+2,B,TUE,3:25 - 4:20,DBMSL:B1:TRK:C04,DBMSL,B1,TRK,C04,practical,B1
+2,B,TUE,3:25 - 4:20,JAVA:B2:AKB:C07,JAVA,B2,AKB,C07,practical,B2
+2,B,WED,9:00 - 9:55,CE:AKB:,CE,,,,incomplete,
+2,B,WED,9:00 - 9:55,CE:ARD:,CE,,,,incomplete,
+2,B,WED,9:55 - 10:50,OS:SDB:506,OS,,SDB,506,theory,all_batches
+2,B,WED,10:50 - 11:45,DSL:B1:RCR:C03,DSL,B1,RCR,C03,practical,B1
+2,B,WED,10:50 - 11:45,OSL:B2:SDB:C08,OSL,B2,SDB,C08,practical,B2
+2,B,WED,10:50 - 11:45,DBMSL:B3:BKP:C07,DBMSL,B3,BKP,C07,practical,B3
+2,B,WED,11:45 - 12:40,DSL:B1:RCR:C03,DSL,B1,RCR,C03,practical,B1
+2,B,WED,11:45 - 12:40,OSL:B2:SDB:C08,OSL,B2,SDB,C08,practical,B2
+2,B,WED,11:45 - 12:40,DBMSL:B3:BKP:C07,DBMSL,B3,BKP,C07,practical,B3
+2,B,WED,1:35- 2:30,DM:BSV:402,DM,,BSV,402,theory,all_batches
+2,B,WED,2:30 - 3:25,WAD:B2:RRJ:C06,WAD,B2,RRJ,C06,practical,B2
+2,B,WED,2:30 - 3:25,DSL:B3:BKP:C03,DSL,B3,BKP,C03,practical,B3
+2,B,WED,2:30 - 3:25,DMT:B1:BSV:D-2,DMT,B1,BSV,D-2,practical,B1
+2,B,WED,3:25 - 4:20,WAD:B2:RRJ:C06,WAD,B2,RRJ,C06,practical,B2
+2,B,WED,3:25 - 4:20,DSL:B3:BKP:C03,DSL,B3,BKP,C03,practical,B3
+2,B,WED,3:25 - 4:20,DMT:B1:BSV:D-2,DMT,B1,BSV,D-2,practical,B1
+2,B,THU,9:00 - 9:55,OSL:B1:SDB:C07,OSL,B1,SDB,C07,practical,B1
+2,B,THU,9:00 - 9:55,DSL:B2:RSD:C06,DSL,B2,RSD,C06,practical,B2
+2,B,THU,9:00 - 9:55,DMT:B3:APD:D-2,DMT,B3,APD,D-2,practical,B3
+2,B,THU,9:55 - 10:50,OSL:B1:SDB:C07,OSL,B1,SDB,C07,practical,B1
+2,B,THU,9:55 - 10:50,DSL:B2:RSD:C06,DSL,B2,RSD,C06,practical,B2
+2,B,THU,9:55 - 10:50,DMT:B3:APD:D-2,DMT,B3,APD,D-2,practical,B3
+2,B,THU,10:50 - 11:45,DBMSL:B1:TRK:C03,DBMSL,B1,TRK,C03,practical,B1
+2,B,THU,10:50 - 11:45,DBMSL:B2:JIR:C07,DBMSL,B2,JIR,C07,practical,B2
+2,B,THU,10:50 - 11:45,JAVA:B3:SUG:C05,JAVA,B3,SUG,C05,practical,B3
+2,B,THU,11:45 - 12:40,DBMSL:B1:TRK:C03,DBMSL,B1,TRK,C03,practical,B1
+2,B,THU,11:45 - 12:40,DBMSL:B2:JIR:C07,DBMSL,B2,JIR,C07,practical,B2
+2,B,THU,11:45 - 12:40,JAVA:B3:SUG:C05,JAVA,B3,SUG,C05,practical,B3
+2,B,THU,1:35- 2:30,DBMS:SAC:402,DBMS,,SAC,402,theory,all_batches
+2,B,THU,2:30 - 3:25,DS:MHW:403,DS,,MHW,403,theory,all_batches
+2,B,THU,3:25 - 4:20,ELH,ELH,,,,elh,separate
+2,B,FRI,9:00 - 9:55,ELH,ELH,,,,elh,separate
+2,B,FRI,9:55 - 10:50,OS:SDB:403,OS,,SDB,403,theory,all_batches
+2,B,FRI,10:50 - 11:45,FCC:B:RVB:C03,FCC,B,RVB,C03,fcc,all_batches
+2,B,FRI,10:50 - 11:45,FCC:B:RVB:C04,FCC,B,RVB,C04,fcc,all_batches
+2,B,FRI,11:45 - 12:40,FCC:B:RVB:C03,FCC,B,RVB,C03,fcc,all_batches
+2,B,FRI,11:45 - 12:40,FCC:B:RVB:C04,FCC,B,RVB,C04,fcc,all_batches
+2,B,FRI,1:35- 2:30,ELH,ELH,,,,elh,separate
+2,B,FRI,2:30 - 3:25,ELH,ELH,,,,elh,separate
+2,B,FRI,3:25 - 4:20,ELH,ELH,,,,elh,separate
+2,B,SAT,9:00 - 9:55,FCC:B:RVB:C03,FCC,B,RVB,C03,fcc,all_batches
+2,B,SAT,9:00 - 9:55,FCC:B:RVB:C04,FCC,B,RVB,C04,fcc,all_batches
+2,B,SAT,9:55 - 10:50,FCC:B:RVB:C03,FCC,B,RVB,C03,fcc,all_batches
+2,B,SAT,9:55 - 10:50,FCC:B:RVB:C04,FCC,B,RVB,C04,fcc,all_batches
+2,B,SAT,10:50 - 11:45,WAD:B1:AKK:C05,WAD,B1,AKK,C05,practical,B1
+2,B,SAT,10:50 - 11:45,JAVA:B2:AKB:C07,JAVA,B2,AKB,C07,practical,B2
+2,B,SAT,11:45 - 12:40,WAD:B1:AKK:C05,WAD,B1,AKK,C05,practical,B1
+2,B,SAT,11:45 - 12:40,JAVA:B2:AKB:C07,JAVA,B2,AKB,C07,practical,B2
+2,B,SAT,12:40 - 1:35,JAVA:B3:SUG:C07,JAVA,B3,SUG,C07,practical,B3
+2,B,SAT,1:35- 2:30,JAVA:B3:SUG:C07,JAVA,B3,SUG,C07,practical,B3
+2,B,SAT,2:30 - 3:25,ELH,ELH,,,,elh,separate
+2,B,SAT,3:25 - 4:20,ELH,ELH,,,,elh,separate
+2,C,MON,9:00 - 9:55,OSL:C3:RVB:C03,OSL,C3,RVB,C03,practical,C3
+2,C,MON,9:00 - 9:55,WAD:C2:DJU:C04,WAD,C2,DJU,C04,practical,C2
+2,C,MON,9:00 - 9:55,DSL:C1:PLK:C08,DSL,C1,PLK,C08,practical,C1
+2,C,MON,9:55 - 10:50,OSL:C3:RVB:C03,OSL,C3,RVB,C03,practical,C3
+2,C,MON,9:55 - 10:50,WAD:C2:DJU:C04,WAD,C2,DJU,C04,practical,C2
+2,C,MON,9:55 - 10:50,DSL:C1:PLK:C08,DSL,C1,PLK,C08,practical,C1
+2,C,MON,10:50 - 11:45,DBMSL:C1:PAB:C05,DBMSL,C1,PAB,C05,practical,C1
+2,C,MON,10:50 - 11:45,JAVA:C2:AMK:C04,JAVA,C2,AMK,C04,practical,C2
+2,C,MON,10:50 - 11:45,DBMSL:C3:SAC:C08,DBMSL,C3,SAC,C08,practical,C3
+2,C,MON,11:45 - 12:40,DBMSL:C1:PAB:C05,DBMSL,C1,PAB,C05,practical,C1
+2,C,MON,11:45 - 12:40,JAVA:C2:AMK:C04,JAVA,C2,AMK,C04,practical,C2
+2,C,MON,11:45 - 12:40,DBMSL:C3:SAC:C08,DBMSL,C3,SAC,C08,practical,C3
+2,C,MON,1:35- 2:30,DM:TNM:404,DM,,TNM,404,theory,all_batches
+2,C,MON,2:30 - 3:25,DSL:C2:BKP:C03,DSL,C2,BKP,C03,practical,C2
+2,C,MON,2:30 - 3:25,DSL:C3:PLK:C04,DSL,C3,PLK,C04,practical,C3
+2,C,MON,2:30 - 3:25,DMT:C1:TNM:C-1,DMT,C1,TNM,C-1,practical,C1
+2,C,MON,3:25 - 4:20,DSL:C2:BKP:C03,DSL,C2,BKP,C03,practical,C2
+2,C,MON,3:25 - 4:20,DSL:C3:PLK:C04,DSL,C3,PLK,C04,practical,C3
+2,C,MON,3:25 - 4:20,DMT:C1:TNM:C-1,DMT,C1,TNM,C-1,practical,C1
+2,C,TUE,9:00 - 9:55,DBMS:SAC:403,DBMS,,SAC,403,theory,all_batches
+2,C,TUE,9:55 - 10:50,DS:PLK:403,DS,,PLK,403,theory,all_batches
+2,C,TUE,10:50 - 11:45,CE:AKB:,CE,,,,incomplete,
+2,C,TUE,10:50 - 11:45,CE:ARD:,CE,,,,incomplete,
+2,C,TUE,11:45 - 12:40,OS:RVB:401,OS,,RVB,401,theory,all_batches
+2,C,TUE,1:35- 2:30,DMT:C3:SAW:C-1,DMT,C3,SAW,C-1,practical,C3
+2,C,TUE,2:30 - 3:25,DMT:C3:SAW:C-1,DMT,C3,SAW,C-1,practical,C3
+2,C,TUE,3:25 - 4:20,ELH,ELH,,,,elh,separate
+2,C,WED,9:00 - 9:55,JAVA:C1:AKB:C04,JAVA,C1,AKB,C04,practical,C1
+2,C,WED,9:00 - 9:55,DBMSL:C2:DRV:C03,DBMSL,C2,DRV,C03,practical,C2
+2,C,WED,9:00 - 9:55,DBMSL:C2:BKP:C03,DBMSL,C2,BKP,C03,practical,C2
+2,C,WED,9:00 - 9:55,DSL:C3:PLK:C05,DSL,C3,PLK,C05,practical,C3
+2,C,WED,9:55 - 10:50,JAVA:C1:AKB:C04,JAVA,C1,AKB,C04,practical,C1
+2,C,WED,9:55 - 10:50,DBMSL:C2:DRV:C03,DBMSL,C2,DRV,C03,practical,C2
+2,C,WED,9:55 - 10:50,DBMSL:C2:BKP:C03,DBMSL,C2,BKP,C03,practical,C2
+2,C,WED,9:55 - 10:50,DSL:C3:PLK:C05,DSL,C3,PLK,C05,practical,C3
+2,C,WED,10:50 - 11:45,ELH,ELH,,,,elh,separate
+2,C,WED,11:45 - 12:40,DM:TNM:405,DM,,TNM,405,theory,all_batches
+2,C,WED,1:35- 2:30,OS:RVB:401,OS,,RVB,401,theory,all_batches
+2,C,WED,2:30 - 3:25,OSL:C1:RVB:C04,OSL,C1,RVB,C04,practical,C1
+2,C,WED,2:30 - 3:25,JAVA:C3:AKB:C10,JAVA,C3,AKB,C10,practical,C3
+2,C,WED,3:25 - 4:20,OSL:C1:RVB:C04,OSL,C1,RVB,C04,practical,C1
+2,C,WED,3:25 - 4:20,JAVA:C3:AKB:C10,JAVA,C3,AKB,C10,practical,C3
+2,C,THU,9:00 - 9:55,DBMSL:C2:DRV:C03,DBMSL,C2,DRV,C03,practical,C2
+2,C,THU,9:00 - 9:55,DBMSL:C2:BKP:C03,DBMSL,C2,BKP,C03,practical,C2
+2,C,THU,9:00 - 9:55,JAVA:C3:AKB:C08,JAVA,C3,AKB,C08,practical,C3
+2,C,THU,9:00 - 9:55,WAD:C1:AVD:C04,WAD,C1,AVD,C04,practical,C1
+2,C,THU,9:55 - 10:50,DBMSL:C2:DRV:C03,DBMSL,C2,DRV,C03,practical,C2
+2,C,THU,9:55 - 10:50,DBMSL:C2:BKP:C03,DBMSL,C2,BKP,C03,practical,C2
+2,C,THU,9:55 - 10:50,JAVA:C3:AKB:C08,JAVA,C3,AKB,C08,practical,C3
+2,C,THU,9:55 - 10:50,WAD:C1:AVD:C04,WAD,C1,AVD,C04,practical,C1
+2,C,THU,10:50 - 11:45,DBMS:SAC:401,DBMS,,SAC,401,theory,all_batches
+2,C,THU,12:40 - 1:35,DS:PLK:401,DS,,PLK,401,theory,all_batches
+2,C,THU,1:35- 2:30,OS:RVB:401,OS,,RVB,401,theory,all_batches
+2,C,THU,2:30 - 3:25,DMT:C2:TNM:C-1,DMT,C2,TNM,C-1,practical,C2
+2,C,THU,3:25 - 4:20,DMT:C2:TNM:C-1,DMT,C2,TNM,C-1,practical,C2
+2,C,FRI,9:00 - 9:55,DBMSL:C3:SAC:C08,DBMSL,C3,SAC,C08,practical,C3
+2,C,FRI,9:00 - 9:55,JAVA:C2:AMK:C07,JAVA,C2,AMK,C07,practical,C2
+2,C,FRI,9:00 - 9:55,DSL:C1:PLK:C05,DSL,C1,PLK,C05,practical,C1
+2,C,FRI,9:55 - 10:50,DBMSL:C3:SAC:C08,DBMSL,C3,SAC,C08,practical,C3
+2,C,FRI,9:55 - 10:50,JAVA:C2:AMK:C07,JAVA,C2,AMK,C07,practical,C2
+2,C,FRI,9:55 - 10:50,DSL:C1:PLK:C05,DSL,C1,PLK,C05,practical,C1
+2,C,FRI,10:50 - 11:45,DBMSL:C1:PAB:C05,DBMSL,C1,PAB,C05,practical,C1
+2,C,FRI,10:50 - 11:45,DSL:C2:BKP:C07,DSL,C2,BKP,C07,practical,C2
+2,C,FRI,10:50 - 11:45,WAD:C3:AKK:C08,WAD,C3,AKK,C08,practical,C3
+2,C,FRI,11:45 - 12:40,DBMSL:C1:PAB:C05,DBMSL,C1,PAB,C05,practical,C1
+2,C,FRI,11:45 - 12:40,DSL:C2:BKP:C07,DSL,C2,BKP,C07,practical,C2
+2,C,FRI,11:45 - 12:40,WAD:C3:AKK:C08,WAD,C3,AKK,C08,practical,C3
+2,C,FRI,1:35- 2:30,Mentor Mentee,Mentor Mentee,,,,mentor_mentee,
+2,C,FRI,2:30 - 3:25,FCC:C:GKD:C03,FCC,C,GKD,C03,fcc,all_batches
+2,C,FRI,2:30 - 3:25,FCC:C:GKD:C04,FCC,C,GKD,C04,fcc,all_batches
+2,C,FRI,3:25 - 4:20,FCC:C:GKD:C03,FCC,C,GKD,C03,fcc,all_batches
+2,C,FRI,3:25 - 4:20,FCC:C:GKD:C04,FCC,C,GKD,C04,fcc,all_batches
+2,C,SAT,12:40 - 1:35,JAVA:C1:AKB:C05,JAVA,C1,AKB,C05,practical,C1
+2,C,SAT,12:40 - 1:35,OSL:C2:NIZ:C08,OSL,C2,NIZ,C08,practical,C2
+2,C,SAT,1:35- 2:30,JAVA:C1:AKB:C05,JAVA,C1,AKB,C05,practical,C1
+2,C,SAT,1:35- 2:30,OSL:C2:NIZ:C08,OSL,C2,NIZ,C08,practical,C2
+2,C,SAT,2:30 - 3:25,FCC:C:GKD:C03,FCC,C,GKD,C03,fcc,all_batches
+2,C,SAT,2:30 - 3:25,FCC:C:GKD:C04,FCC,C,GKD,C04,fcc,all_batches
+2,C,SAT,3:25 - 4:20,FCC:C:GKD:C03,FCC,C,GKD,C03,fcc,all_batches
+2,C,SAT,3:25 - 4:20,FCC:C:GKD:C04,FCC,C,GKD,C04,fcc,all_batches
+3,B,MON,9:00 - 9:55,CNL:B3:ANG:C10,CNL,B3,ANG,C10,practical,B3
+3,B,MON,9:55 - 10:50,CNL:B3:ANG:C10,CNL,B3,ANG,C10,practical,B3
+3,B,MON,10:50 - 11:45,ELH,ELH,,,,elh,separate
+3,B,MON,12:40 - 1:35,CN:ANG:402,CN,,ANG,402,theory,all_batches
+3,B,MON,1:35- 2:30,DAA:SPR:402,DAA,,SPR,402,theory,all_batches
+3,B,MON,2:30 - 3:25,CNL:B1:ANG:C05,CNL,B1,ANG,C05,practical,B1
+3,B,MON,2:30 - 3:25,DAAL:B2:SWP:C06,DAAL,B2,SWP,C06,practical,B2
+3,B,MON,3:25 - 4:20,CNL:B1:ANG:C05,CNL,B1,ANG,C05,practical,B1
+3,B,MON,3:25 - 4:20,DAAL:B2:SWP:C06,DAAL,B2,SWP,C06,practical,B2
+3,B,TUE,9:00 - 9:55,ELH,ELH,,,,elh,separate
+3,B,TUE,9:55 - 10:50,CN:ANG:405,CN,,ANG,405,theory,all_batches
+3,B,TUE,12:40 - 1:35,DAA:SPR:403,DAA,,SPR,403,theory,all_batches
+3,B,TUE,1:35- 2:30,TOC:MHW:403,TOC,,MHW,403,theory,all_batches
+3,B,TUE,2:30 - 3:25,POE:ASB:506,POE,,ASB,506,theory,all_batches
+3,B,TUE,3:25 - 4:20,POE:ASB:506,POE,,ASB,506,theory,all_batches
+3,B,WED,9:00 - 9:55,CNL:B2:ANG:C08,CNL,B2,ANG,C08,practical,B2
+3,B,WED,9:00 - 9:55,DAAL:B3:DIH:C09,DAAL,B3,DIH,C09,practical,B3
+3,B,WED,9:00 - 9:55,DAAL:B1:SPR:C10,DAAL,B1,SPR,C10,practical,B1
+3,B,WED,9:55 - 10:50,CNL:B2:ANG:C08,CNL,B2,ANG,C08,practical,B2
+3,B,WED,9:55 - 10:50,DAAL:B3:DIH:C09,DAAL,B3,DIH,C09,practical,B3
+3,B,WED,9:55 - 10:50,DAAL:B1:SPR:C10,DAAL,B1,SPR,C10,practical,B1
+3,B,WED,12:40 - 1:35,TOC:MHW:402,TOC,,MHW,402,theory,all_batches
+3,B,WED,1:35- 2:30,DAA:SPR:404,DAA,,SPR,404,theory,all_batches
+3,B,WED,2:30 - 3:25,SL:DIH:405,SL,,DIH,405,theory,all_batches
+3,B,WED,3:25 - 4:20,SL:DIH:405,SL,,DIH,405,theory,all_batches
+3,B,THU,9:00 - 9:55,CN:ANG:402,CN,,ANG,402,theory,all_batches
+3,B,THU,9:55 - 10:50,ELH,ELH,,,,elh,separate
+3,B,THU,12:40 - 1:35,TOC:MHW:402,TOC,,MHW,402,theory,all_batches
+3,B,THU,1:35- 2:30,Mentor Mentee,Mentor Mentee,,,,mentor_mentee,
+3,B,THU,2:30 - 3:25,Flexi:GKD:C09,Flexi,,GKD,C09,flexi,all_batches
+3,B,THU,2:30 - 3:25,Flexi:GKD:C10,Flexi,,GKD,C10,flexi,all_batches
+3,B,THU,3:25 - 4:20,Flexi:GKD:C09,Flexi,,GKD,C09,flexi,all_batches
+3,B,THU,3:25 - 4:20,Flexi:GKD:C10,Flexi,,GKD,C10,flexi,all_batches
+3,B,FRI,9:00 - 9:55,MLR:SUG:C06,MLR,,SUG,C06,theory,all_batches
+3,B,FRI,9:55 - 10:50,MLR:SUG:C06,MLR,,SUG,C06,theory,all_batches
+3,B,FRI,10:50 - 11:45,MLC:SUG:C06,MLC,,SUG,C06,theory,all_batches
+3,B,FRI,12:40 - 1:35,ELH,ELH,,,,elh,separate
+3,B,FRI,1:35- 2:30,ELH,ELH,,,,elh,separate
+3,B,FRI,2:30 - 3:25,SL:DIH:404,SL,,DIH,404,theory,all_batches
+3,B,FRI,3:25 - 4:20,SL:DIH:404,SL,,DIH,404,theory,all_batches
+3,B,SAT,9:00 - 9:55,MLC:SUG:C06,MLC,,SUG,C06,theory,all_batches
+3,B,SAT,9:55 - 10:50,MLC:SUG:C06,MLC,,SUG,C06,theory,all_batches
+3,B,SAT,10:50 - 11:45,MLR:SUG:C06,MLR,,SUG,C06,theory,all_batches
+3,B,SAT,12:40 - 1:35,Flexi:GKD:C09,Flexi,,GKD,C09,flexi,all_batches
+3,B,SAT,12:40 - 1:35,Flexi:GKDP:C10,Flexi,,GKDP,C10,flexi,all_batches
+3,B,SAT,1:35- 2:30,Flexi:GKD:C09,Flexi,,GKD,C09,flexi,all_batches
+3,B,SAT,1:35- 2:30,Flexi:GKD:C10,Flexi,,GKD,C10,flexi,all_batches
+3,B,SAT,2:30 - 3:25,ELH,ELH,,,,elh,separate
+3,B,SAT,3:25 - 4:20,ELH,ELH,,,,elh,separate
+3,C,MON,9:00 - 9:55,CN:ANK:402,CN,,ANK,402,theory,all_batches
+3,C,MON,9:55 - 10:50,TOC:VTI:402,TOC,,VTI,402,theory,all_batches
+3,C,MON,10:50 - 11:45,DAAL:C2:SPR:C06,DAAL,C2,SPR,C06,practical,C2
+3,C,MON,11:45 - 12:40,DAAL:C2:SPR:C06,DAAL,C2,SPR,C06,practical,C2
+3,C,MON,1:35- 2:30,ELH,ELH,,,,elh,separate
+3,C,MON,2:30 - 3:25,Flexi:MHW:C09,Flexi,,MHW,C09,flexi,all_batches
+3,C,MON,2:30 - 3:25,Flexi:MHW:C10,Flexi,,MHW,C10,flexi,all_batches
+3,C,MON,3:25 - 4:20,Flexi:MHW:C09,Flexi,,MHW,C09,flexi,all_batches
+3,C,MON,3:25 - 4:20,Flexi:MHW:C10,Flexi,,MHW,C10,flexi,all_batches
+3,C,TUE,9:00 - 9:55,CNL:C3:SDB:C05,CNL,C3,SDB,C05,practical,C3
+3,C,TUE,9:00 - 9:55,DAAL:C1:SPR:C06,DAAL,C1,SPR,C06,practical,C1
+3,C,TUE,9:55 - 10:50,CNL:C3:SDB:C05,CNL,C3,SDB,C05,practical,C3
+3,C,TUE,9:55 - 10:50,DAAL:C1:SPR:C06,DAAL,C1,SPR,C06,practical,C1
+3,C,TUE,12:40 - 1:35,CNL:C1:ANK:C07,CNL,C1,ANK,C07,practical,C1
+3,C,TUE,12:40 - 1:35,CNL:C2:AVD:C03,CNL,C2,AVD,C03,practical,C2
+3,C,TUE,12:40 - 1:35,DAAL:C3:DIH:C05,DAAL,C3,DIH,C05,practical,C3
+3,C,TUE,1:35- 2:30,CNL:C1:ANK:C07,CNL,C1,ANK,C07,practical,C1
+3,C,TUE,1:35- 2:30,CNL:C2:AVD:C03,CNL,C2,AVD,C03,practical,C2
+3,C,TUE,1:35- 2:30,DAAL:C3:DIH:C05,DAAL,C3,DIH,C05,practical,C3
+3,C,TUE,2:30 - 3:25,TOC:VTI:405,TOC,,VTI,405,theory,all_batches
+3,C,TUE,3:25 - 4:20,Mentor Mentee,Mentor Mentee,,,,mentor_mentee,
+3,C,WED,9:00 - 9:55,ELH,ELH,,,,elh,separate
+3,C,WED,9:55 - 10:50,ELH,ELH,,,,elh,separate
+3,C,WED,12:40 - 1:35,DAA:DSD:404,DAA,,DSD,404,theory,all_batches
+3,C,WED,1:35- 2:30,CN:ANK:403,CN,,ANK,403,theory,all_batches
+3,C,WED,2:30 - 3:25,POE:ASB:404,POE,,ASB,404,theory,all_batches
+3,C,WED,3:25 - 4:20,POE:ASB:404,POE,,ASB,404,theory,all_batches
+3,C,THU,9:00 - 9:55,DAA:DSD:404,DAA,,DSD,404,theory,all_batches
+3,C,THU,9:55 - 10:50,TOC:VTI:404,TOC,,VTI,404,theory,all_batches
+3,C,THU,12:40 - 1:35,CN:ANK:404,CN,,ANK,404,theory,all_batches
+3,C,THU,1:35- 2:30,DAA:DSD:404,DAA,,DSD,404,theory,all_batches
+3,C,THU,2:30 - 3:25,SL:RSD:405,SL,,RSD,405,theory,all_batches
+3,C,THU,3:25 - 4:20,SL:RSD:405,SL,,RSD,405,theory,all_batches
+3,C,FRI,9:00 - 9:55,MLR:SUG:C06,MLR,,SUG,C06,theory,all_batches
+3,C,FRI,9:55 - 10:50,MLR:SUG:C06,MLR,,SUG,C06,theory,all_batches
+3,C,FRI,10:50 - 11:45,MLC:SUG:C06,MLC,,SUG,C06,theory,all_batches
+3,C,FRI,12:40 - 1:35,SL:RSD:404,SL,,RSD,404,theory,all_batches
+3,C,FRI,1:35- 2:30,SL:RSD:404,SL,,RSD,404,theory,all_batches
+3,C,FRI,2:30 - 3:25,ELH,ELH,,,,elh,separate
+3,C,FRI,3:25 - 4:20,ELH,ELH,,,,elh,separate
+3,C,SAT,9:00 - 9:55,MLC:SUG:C06,MLC,,SUG,C06,theory,all_batches
+3,C,SAT,9:55 - 10:50,MLC:SUG:C06,MLC,,SUG,C06,theory,all_batches
+3,C,SAT,10:50 - 11:45,MLR:SUG:C06,MLR,,SUG,C06,theory,all_batches
+3,C,SAT,12:40 - 1:35,ELH,ELH,,,,elh,separate
+3,C,SAT,1:35- 2:30,ELH,ELH,,,,elh,separate
+3,C,SAT,2:30 - 3:25,Flexi:MHW:C09,Flexi,,MHW,C09,flexi,all_batches
+3,C,SAT,2:30 - 3:25,Flexi:MHW:C10,Flexi,,MHW,C10,flexi,all_batches
+3,C,SAT,3:25 - 4:20,Flexi:MHW:C09,Flexi,,MHW,C09,flexi,all_batches
+3,C,SAT,3:25 - 4:20,Flexi:MHW:C10,Flexi,,MHW,C10,flexi,all_batches
