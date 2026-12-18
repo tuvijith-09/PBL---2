@@ -16,3 +16,5 @@ venv/
 
 # Generated scenario test outputs
 timetable_scenario/scenarios/
+# Unused empty file
+timetable_scenario/validator.py
