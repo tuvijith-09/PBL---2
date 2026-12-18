@@ -1,0 +1,18 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary Excel lock files
+~$*.xlsx
+
+# Editor and system files
+.vscode/
+.DS_Store
+
+# Generated scenario test outputs
+timetable_scenario/scenarios/
