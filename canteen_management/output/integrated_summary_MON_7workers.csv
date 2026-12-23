@@ -1,0 +1,2 @@
+day,worker_count,total_orders,total_food_lines,total_portions,average_payment_wait_seconds,maximum_payment_wait_seconds,average_preparation_wait_seconds,average_collection_wait_seconds,average_total_customer_wait_seconds,maximum_total_customer_wait_seconds,maximum_waiting_groups,average_waiting_groups
+MON,7,71,163,209,566.38,1399.0,87.52,158.87,755.25,1666.0,8,2.23

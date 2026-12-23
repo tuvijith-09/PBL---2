@@ -1,0 +1,229 @@
+student_id,selected_counters,counter,queue_join_time,service_start_time,waiting_time_seconds,service_time_seconds,service_end_time
+VS218,"food, juice",food,11:47:16,11:47:16,0,60,11:48:16
+VS154,juice,juice,11:47:35,11:47:35,0,30,11:48:05
+VS183,hot_beverage,hot_beverage,11:47:37,11:47:37,0,40,11:48:17
+VS203,juice,juice,11:47:57,11:48:05,8,30,11:48:35
+VS299,"food, juice",food,11:47:16,11:48:16,60,60,11:49:16
+VS170,hot_beverage,hot_beverage,11:48:30,11:48:30,0,40,11:49:10
+VS163,"juice, hot_beverage",juice,11:48:03,11:48:35,32,30,11:49:05
+VS218,"food, juice",juice,11:48:16,11:49:05,49,30,11:49:35
+VS199,hot_beverage,hot_beverage,11:48:45,11:49:10,25,40,11:49:50
+VS230,"food, hot_beverage",food,11:47:24,11:49:16,112,60,11:50:16
+VS211,juice,juice,11:48:21,11:49:35,74,30,11:50:05
+VS163,"juice, hot_beverage",hot_beverage,11:49:05,11:49:50,45,40,11:50:30
+VS223,juice,juice,11:48:29,11:50:05,96,30,11:50:35
+VS227,"food, juice",food,11:47:25,11:50:16,171,60,11:51:16
+VS230,"food, hot_beverage",hot_beverage,11:50:16,11:50:30,14,40,11:51:10
+VS174,juice,juice,11:48:42,11:50:35,113,30,11:51:05
+VS168,"juice, hot_beverage",juice,11:48:57,11:51:05,128,30,11:51:35
+VS166,food,food,11:47:28,11:51:16,228,60,11:52:16
+VS299,"food, juice",juice,11:49:16,11:51:35,139,30,11:52:05
+VS168,"juice, hot_beverage",hot_beverage,11:51:35,11:51:35,0,40,11:52:15
+VS179,"juice, hot_beverage",juice,11:49:31,11:52:05,154,30,11:52:35
+VS236,food,food,11:47:35,11:52:16,281,60,11:53:16
+VS227,"food, juice",juice,11:51:16,11:52:35,79,30,11:53:05
+VS179,"juice, hot_beverage",hot_beverage,11:52:35,11:52:35,0,40,11:53:15
+VS294,food,food,11:47:36,11:53:16,340,60,11:54:16
+VS275,"food, hot_beverage",food,11:47:37,11:54:16,399,60,11:55:16
+VS290,food,food,11:47:39,11:55:16,457,60,11:56:16
+VS275,"food, hot_beverage",hot_beverage,11:55:16,11:55:16,0,40,11:55:56
+VS151,food,food,11:47:47,11:56:16,509,60,11:57:16
+VS184,"food, juice, hot_beverage",food,11:47:53,11:57:16,563,60,11:58:16
+VS254,food,food,11:47:53,11:58:16,623,60,11:59:16
+VS184,"food, juice, hot_beverage",juice,11:58:16,11:58:16,0,30,11:58:46
+VS184,"food, juice, hot_beverage",hot_beverage,11:58:46,11:58:46,0,40,11:59:26
+VS285,"food, juice",food,11:47:55,11:59:16,681,60,12:00:16
+VS253,"food, juice",food,11:47:56,12:00:16,740,60,12:01:16
+VS285,"food, juice",juice,12:00:16,12:00:16,0,30,12:00:46
+VS272,"food, hot_beverage",food,11:47:58,12:01:16,798,60,12:02:16
+VS253,"food, juice",juice,12:01:16,12:01:16,0,30,12:01:46
+VS237,food,food,11:48:01,12:02:16,855,60,12:03:16
+VS272,"food, hot_beverage",hot_beverage,12:02:16,12:02:16,0,40,12:02:56
+VS222,"food, hot_beverage",food,11:48:02,12:03:16,914,60,12:04:16
+VS249,food,food,11:48:03,12:04:16,973,60,12:05:16
+VS222,"food, hot_beverage",hot_beverage,12:04:16,12:04:16,0,40,12:04:56
+VS196,food,food,11:48:05,12:05:16,1031,60,12:06:16
+VS228,"food, juice",food,11:48:05,12:06:16,1091,60,12:07:16
+VS155,"food, juice",food,11:48:08,12:07:16,1148,60,12:08:16
+VS228,"food, juice",juice,12:07:16,12:07:16,0,30,12:07:46
+VS159,food,food,11:48:08,12:08:16,1208,60,12:09:16
+VS155,"food, juice",juice,12:08:16,12:08:16,0,30,12:08:46
+VS264,"food, hot_beverage",food,11:48:08,12:09:16,1268,60,12:10:16
+VS293,"food, juice",food,11:48:11,12:10:16,1325,60,12:11:16
+VS264,"food, hot_beverage",hot_beverage,12:10:16,12:10:16,0,40,12:10:56
+VS225,"food, juice",food,11:48:14,12:11:16,1382,60,12:12:16
+VS293,"food, juice",juice,12:11:16,12:11:16,0,30,12:11:46
+VS280,"food, hot_beverage",food,11:48:14,12:12:16,1442,60,12:13:16
+VS225,"food, juice",juice,12:12:16,12:12:16,0,30,12:12:46
+VS156,"food, juice",food,11:48:17,12:13:16,1499,60,12:14:16
+VS280,"food, hot_beverage",hot_beverage,12:13:16,12:13:16,0,40,12:13:56
+VS201,"food, juice",food,11:48:17,12:14:16,1559,60,12:15:16
+VS156,"food, juice",juice,12:14:16,12:14:16,0,30,12:14:46
+VS214,food,food,11:48:17,12:15:16,1619,60,12:16:16
+VS201,"food, juice",juice,12:15:16,12:15:16,0,30,12:15:46
+VS182,"food, juice",food,11:48:18,12:16:16,1678,60,12:17:16
+VS286,food,food,11:48:24,12:17:16,1732,60,12:18:16
+VS182,"food, juice",juice,12:17:16,12:17:16,0,30,12:17:46
+VS195,"food, juice, hot_beverage",food,11:48:26,12:18:16,1790,60,12:19:16
+VS243,"food, juice, hot_beverage",food,11:48:28,12:19:16,1848,60,12:20:16
+VS195,"food, juice, hot_beverage",juice,12:19:16,12:19:16,0,30,12:19:46
+VS195,"food, juice, hot_beverage",hot_beverage,12:19:46,12:19:46,0,40,12:20:26
+VS217,"food, hot_beverage",food,11:48:32,12:20:16,1904,60,12:21:16
+VS243,"food, juice, hot_beverage",juice,12:20:16,12:20:16,0,30,12:20:46
+VS243,"food, juice, hot_beverage",hot_beverage,12:20:46,12:20:46,0,40,12:21:26
+VS181,"food, hot_beverage",food,11:48:35,12:21:16,1961,60,12:22:16
+VS217,"food, hot_beverage",hot_beverage,12:21:16,12:21:26,10,40,12:22:06
+VS296,"food, juice",food,11:48:37,12:22:16,2019,60,12:23:16
+VS181,"food, hot_beverage",hot_beverage,12:22:16,12:22:16,0,40,12:22:56
+VS213,food,food,11:48:41,12:23:16,2075,60,12:24:16
+VS296,"food, juice",juice,12:23:16,12:23:16,0,30,12:23:46
+VS204,food,food,11:48:43,12:24:16,2133,60,12:25:16
+VS187,food,food,11:48:45,12:25:16,2191,60,12:26:16
+VS188,"food, juice",food,11:48:46,12:26:16,2250,60,12:27:16
+VS258,"food, juice",food,11:48:52,12:27:16,2304,60,12:28:16
+VS188,"food, juice",juice,12:27:16,12:27:16,0,30,12:27:46
+VS261,"food, juice",food,11:48:52,12:28:16,2364,60,12:29:16
+VS258,"food, juice",juice,12:28:16,12:28:16,0,30,12:28:46
+VS284,food,food,11:48:53,12:29:16,2423,60,12:30:16
+VS261,"food, juice",juice,12:29:16,12:29:16,0,30,12:29:46
+VS255,"food, juice, hot_beverage",food,11:48:55,12:30:16,2481,60,12:31:16
+VS221,"food, juice",food,11:48:58,12:31:16,2538,60,12:32:16
+VS255,"food, juice, hot_beverage",juice,12:31:16,12:31:16,0,30,12:31:46
+VS255,"food, juice, hot_beverage",hot_beverage,12:31:46,12:31:46,0,40,12:32:26
+VS180,food,food,11:48:59,12:32:16,2597,60,12:33:16
+VS221,"food, juice",juice,12:32:16,12:32:16,0,30,12:32:46
+VS283,"food, juice",food,11:49:00,12:33:16,2656,60,12:34:16
+VS207,food,food,11:49:01,12:34:16,2715,60,12:35:16
+VS283,"food, juice",juice,12:34:16,12:34:16,0,30,12:34:46
+VS242,"food, juice",food,11:49:13,12:35:16,2763,60,12:36:16
+VS281,"food, juice",food,11:49:19,12:36:16,2817,60,12:37:16
+VS242,"food, juice",juice,12:36:16,12:36:16,0,30,12:36:46
+VS271,"food, juice, hot_beverage",food,11:49:21,12:37:16,2875,60,12:38:16
+VS281,"food, juice",juice,12:37:16,12:37:16,0,30,12:37:46
+VS240,food,food,11:49:27,12:38:16,2929,60,12:39:16
+VS271,"food, juice, hot_beverage",juice,12:38:16,12:38:16,0,30,12:38:46
+VS271,"food, juice, hot_beverage",hot_beverage,12:38:46,12:38:46,0,40,12:39:26
+VS186,food,food,11:49:31,12:39:16,2985,60,12:40:16
+VS256,food,food,11:49:42,12:40:16,3034,60,12:41:16
+VS063,"food, hot_beverage",food,12:42:25,12:42:25,0,60,12:43:25
+VS020,juice,juice,12:42:34,12:42:34,0,30,12:43:04
+VS072,hot_beverage,hot_beverage,12:42:56,12:42:56,0,40,12:43:36
+VS014,"juice, hot_beverage",juice,12:42:46,12:43:04,18,30,12:43:34
+VS109,food,food,12:42:30,12:43:25,55,60,12:44:25
+VS042,juice,juice,12:42:48,12:43:34,46,30,12:44:04
+VS121,hot_beverage,hot_beverage,12:43:09,12:43:36,27,40,12:44:16
+VS113,"juice, hot_beverage",juice,12:42:52,12:44:04,72,30,12:44:34
+VS063,"food, hot_beverage",hot_beverage,12:43:25,12:44:16,51,40,12:44:56
+VS068,"food, juice",food,12:42:37,12:44:25,108,60,12:45:25
+VS006,juice,juice,12:43:06,12:44:34,88,30,12:45:04
+VS014,"juice, hot_beverage",hot_beverage,12:43:34,12:44:56,82,40,12:45:36
+VS105,"juice, hot_beverage",juice,12:43:10,12:45:04,114,30,12:45:34
+VS004,"food, juice",food,12:42:42,12:45:25,163,60,12:46:25
+VS012,juice,juice,12:43:20,12:45:34,134,30,12:46:04
+VS127,hot_beverage,hot_beverage,12:44:13,12:45:36,83,40,12:46:16
+VS056,juice,juice,12:43:24,12:46:04,160,30,12:46:34
+VS113,"juice, hot_beverage",hot_beverage,12:44:34,12:46:16,102,40,12:46:56
+VS106,"food, juice",food,12:42:46,12:46:25,219,60,12:47:25
+VS070,"juice, hot_beverage",juice,12:44:00,12:46:34,154,30,12:47:04
+VS105,"juice, hot_beverage",hot_beverage,12:45:34,12:46:56,82,40,12:47:36
+VS068,"food, juice",juice,12:45:25,12:47:04,99,30,12:47:34
+VS147,"food, hot_beverage",food,12:42:46,12:47:25,279,60,12:48:25
+VS004,"food, juice",juice,12:46:25,12:47:34,69,30,12:48:04
+VS070,"juice, hot_beverage",hot_beverage,12:47:04,12:47:36,32,40,12:48:16
+VS106,"food, juice",juice,12:47:25,12:48:04,39,30,12:48:34
+VS101,"food, juice",food,12:42:48,12:48:25,337,60,12:49:25
+VS147,"food, hot_beverage",hot_beverage,12:48:25,12:48:25,0,40,12:49:05
+VS128,"food, juice",food,12:42:48,12:49:25,397,60,12:50:25
+VS101,"food, juice",juice,12:49:25,12:49:25,0,30,12:49:55
+VS008,"food, juice",food,12:42:49,12:50:25,456,60,12:51:25
+VS128,"food, juice",juice,12:50:25,12:50:25,0,30,12:50:55
+VS032,"food, hot_beverage",food,12:42:51,12:51:25,514,60,12:52:25
+VS008,"food, juice",juice,12:51:25,12:51:25,0,30,12:51:55
+VS104,food,food,12:42:51,12:52:25,574,60,12:53:25
+VS032,"food, hot_beverage",hot_beverage,12:52:25,12:52:25,0,40,12:53:05
+VS136,"food, hot_beverage",food,12:42:52,12:53:25,633,60,12:54:25
+VS057,food,food,12:42:55,12:54:25,690,60,12:55:25
+VS136,"food, hot_beverage",hot_beverage,12:54:25,12:54:25,0,40,12:55:05
+VS041,"food, juice",food,12:42:56,12:55:25,749,60,12:56:25
+VS005,food,food,12:42:58,12:56:25,807,60,12:57:25
+VS041,"food, juice",juice,12:56:25,12:56:25,0,30,12:56:55
+VS096,"food, juice",food,12:42:58,12:57:25,867,60,12:58:25
+VS024,"food, juice, hot_beverage",food,12:42:59,12:58:25,926,60,12:59:25
+VS096,"food, juice",juice,12:58:25,12:58:25,0,30,12:58:55
+VS059,"food, juice",food,12:42:59,12:59:25,986,60,13:00:25
+VS024,"food, juice, hot_beverage",juice,12:59:25,12:59:25,0,30,12:59:55
+VS024,"food, juice, hot_beverage",hot_beverage,12:59:55,12:59:55,0,40,13:00:35
+VS022,"food, hot_beverage",food,12:43:00,13:00:25,1045,60,13:01:25
+VS059,"food, juice",juice,13:00:25,13:00:25,0,30,13:00:55
+VS037,food,food,12:43:02,13:01:25,1103,60,13:02:25
+VS022,"food, hot_beverage",hot_beverage,13:01:25,13:01:25,0,40,13:02:05
+VS046,"food, juice",food,12:43:03,13:02:25,1162,60,13:03:25
+VS027,"food, juice",food,12:43:04,13:03:25,1221,60,13:04:25
+VS046,"food, juice",juice,13:03:25,13:03:25,0,30,13:03:55
+VS038,"food, juice",food,12:43:06,13:04:25,1279,60,13:05:25
+VS027,"food, juice",juice,13:04:25,13:04:25,0,30,13:04:55
+VS069,food,food,12:43:06,13:05:25,1339,60,13:06:25
+VS038,"food, juice",juice,13:05:25,13:05:25,0,30,13:05:55
+VS090,"food, hot_beverage",food,12:43:06,13:06:25,1399,60,13:07:25
+VS131,food,food,12:43:06,13:07:25,1459,60,13:08:25
+VS090,"food, hot_beverage",hot_beverage,13:07:25,13:07:25,0,40,13:08:05
+VS139,food,food,12:43:07,13:08:25,1518,60,13:09:25
+VS062,food,food,12:43:08,13:09:25,1577,60,13:10:25
+VS089,"food, juice, hot_beverage",food,12:43:08,13:10:25,1637,60,13:11:25
+VS047,food,food,12:43:09,13:11:25,1696,60,13:12:25
+VS089,"food, juice, hot_beverage",juice,13:11:25,13:11:25,0,30,13:11:55
+VS089,"food, juice, hot_beverage",hot_beverage,13:11:55,13:11:55,0,40,13:12:35
+VS079,"food, juice",food,12:43:10,13:12:25,1755,60,13:13:25
+VS065,"food, hot_beverage",food,12:43:14,13:13:25,1811,60,13:14:25
+VS079,"food, juice",juice,13:13:25,13:13:25,0,30,13:13:55
+VS013,"food, juice, hot_beverage",food,12:43:15,13:14:25,1870,60,13:15:25
+VS065,"food, hot_beverage",hot_beverage,13:14:25,13:14:25,0,40,13:15:05
+VS073,"food, juice",food,12:43:15,13:15:25,1930,60,13:16:25
+VS013,"food, juice, hot_beverage",juice,13:15:25,13:15:25,0,30,13:15:55
+VS013,"food, juice, hot_beverage",hot_beverage,13:15:55,13:15:55,0,40,13:16:35
+VS007,"food, juice",food,12:43:17,13:16:25,1988,60,13:17:25
+VS073,"food, juice",juice,13:16:25,13:16:25,0,30,13:16:55
+VS074,"food, juice",food,12:43:17,13:17:25,2048,60,13:18:25
+VS007,"food, juice",juice,13:17:25,13:17:25,0,30,13:17:55
+VS080,"food, juice",food,12:43:17,13:18:25,2108,60,13:19:25
+VS074,"food, juice",juice,13:18:25,13:18:25,0,30,13:18:55
+VS134,food,food,12:43:19,13:19:25,2166,60,13:20:25
+VS080,"food, juice",juice,13:19:25,13:19:25,0,30,13:19:55
+VS051,food,food,12:43:20,13:20:25,2225,60,13:21:25
+VS118,"food, juice",food,12:43:20,13:21:25,2285,60,13:22:25
+VS129,"food, juice",food,12:43:20,13:22:25,2345,60,13:23:25
+VS118,"food, juice",juice,13:22:25,13:22:25,0,30,13:22:55
+VS144,"food, hot_beverage",food,12:43:20,13:23:25,2405,60,13:24:25
+VS129,"food, juice",juice,13:23:25,13:23:25,0,30,13:23:55
+VS145,food,food,12:43:24,13:24:25,2461,60,13:25:25
+VS144,"food, hot_beverage",hot_beverage,13:24:25,13:24:25,0,40,13:25:05
+VS150,food,food,12:43:24,13:25:25,2521,60,13:26:25
+VS054,"food, juice",food,12:43:27,13:26:25,2578,60,13:27:25
+VS048,"food, juice",food,12:43:28,13:27:25,2637,60,13:28:25
+VS054,"food, juice",juice,13:27:25,13:27:25,0,30,13:27:55
+VS067,food,food,12:43:30,13:28:25,2695,60,13:29:25
+VS048,"food, juice",juice,13:28:25,13:28:25,0,30,13:28:55
+VS078,"food, juice",food,12:43:31,13:29:25,2754,60,13:30:25
+VS112,"food, juice",food,12:43:35,13:30:25,2810,60,13:31:25
+VS078,"food, juice",juice,13:30:25,13:30:25,0,30,13:30:55
+VS148,food,food,12:43:36,13:31:25,2869,60,13:32:25
+VS112,"food, juice",juice,13:31:25,13:31:25,0,30,13:31:55
+VS034,"food, juice",food,12:43:39,13:32:25,2926,60,13:33:25
+VS009,"food, juice",food,12:43:41,13:33:25,2984,60,13:34:25
+VS034,"food, juice",juice,13:33:25,13:33:25,0,30,13:33:55
+VS097,food,food,12:43:48,13:34:25,3037,60,13:35:25
+VS009,"food, juice",juice,13:34:25,13:34:25,0,30,13:34:55
+VS049,"food, juice, hot_beverage",food,12:43:53,13:35:25,3092,60,13:36:25
+VS045,food,food,12:44:01,13:36:25,3144,60,13:37:25
+VS049,"food, juice, hot_beverage",juice,13:36:25,13:36:25,0,30,13:36:55
+VS049,"food, juice, hot_beverage",hot_beverage,13:36:55,13:36:55,0,40,13:37:35
+VS029,"food, juice",food,12:44:06,13:37:25,3199,60,13:38:25
+VS017,food,food,12:44:07,13:38:25,3258,60,13:39:25
+VS029,"food, juice",juice,13:38:25,13:38:25,0,30,13:38:55
+VS031,"food, juice",food,12:44:09,13:39:25,3316,60,13:40:25
+VS149,"food, juice",food,12:44:14,13:40:25,3371,60,13:41:25
+VS031,"food, juice",juice,13:40:25,13:40:25,0,30,13:40:55
+VS098,"food, juice",food,12:44:15,13:41:25,3430,60,13:42:25
+VS149,"food, juice",juice,13:41:25,13:41:25,0,30,13:41:55
+VS119,food,food,12:44:18,13:42:25,3487,60,13:43:25
+VS098,"food, juice",juice,13:42:25,13:42:25,0,30,13:42:55

@@ -1,0 +1,2 @@
+day,worker_count,total_orders,total_food_lines,total_portions,average_payment_wait_seconds,maximum_payment_wait_seconds,average_preparation_wait_seconds,average_collection_wait_seconds,average_total_customer_wait_seconds,maximum_total_customer_wait_seconds,maximum_waiting_groups,average_waiting_groups
+FRI,7,76,173,203,501.58,1006.0,92.89,162.24,693.82,1338.0,10,2.64

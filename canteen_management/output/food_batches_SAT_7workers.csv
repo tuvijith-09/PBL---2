@@ -1,0 +1,5 @@
+batch_id,worker,food_category,number_of_orders,veg_quantity,non_veg_quantity,total_quantity,batch_start,batch_completion,preparation_seconds
+NOODLES_WORKER_1,NOODLES_WORKER,NOODLES,5,3,2,5,11:47:28,11:51:43,255
+NOODLES_WORKER_2,NOODLES_WORKER,NOODLES,6,8,0,8,11:51:43,11:56:43,300
+FRIED_RICE_WORKER_1,FRIED_RICE_WORKER,FRIED RICE,6,5,2,7,11:47:28,11:52:13,285
+FRIED_RICE_WORKER_2,FRIED_RICE_WORKER,FRIED RICE,3,7,0,7,11:52:13,11:56:58,285

@@ -1,0 +1,2 @@
+day,worker_count,total_orders,total_food_lines,total_portions,average_payment_wait_seconds,maximum_payment_wait_seconds,average_preparation_wait_seconds,average_collection_wait_seconds,average_total_customer_wait_seconds,maximum_total_customer_wait_seconds,maximum_waiting_groups,average_waiting_groups
+WED,7,69,170,214,449.07,904.0,81.5,152.61,631.68,1276.0,9,2.26
